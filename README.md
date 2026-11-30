@@ -1,18 +1,21 @@
-# Oi, eu sou o Lucas 👋
+<img src="assets/ldz-perfil.svg" width="960" alt="Lucas Detoni (@ludezam) | Da TV à web">
 
-Crio apps para Android TV e para a web a partir de coisas que eu quero usar no dia a dia. Gosto de testar na tela em que o app vai rodar e ir ajustando até ficar bom de usar.
-
-![Ilustração dos projetos LDZ: TV, arte e clima](assets/projetos-ldz.svg)
+Crio apps para Android TV e para a web que eu quero usar no dia a dia. Testo no aparelho em que vão rodar, seja de controle remoto na mão ou pelo celular.
 
 ## Projetos em destaque
 
-**TV LDZ** · Uma tela inicial para Android TV, feita para navegar com o controle remoto.  
-[Ver código](https://github.com/ludezam/TV-LDZ) · [Experimentar a demo](https://ludezam.github.io/TV-LDZ/demo.html)
+### TV LDZ
+Uma tela inicial para Android TV, pensada para navegar com o controle remoto.  
+[Ver projeto](https://github.com/ludezam/TV-LDZ) · [Testar a demo](https://ludezam.github.io/TV-LDZ/demo.html)
 
-**Quadro LDZ** · Um quadro digital com arte, hora e clima. São 40 obras que ficam disponíveis offline, incluindo pinturas brasileiras.  
-[Ver código](https://github.com/ludezam/Quadro-LDZ) · [Experimentar a demo](https://ludezam.github.io/Quadro-LDZ/demo.html)
+### Quadro LDZ
+Transforma a TV em um quadro digital com arte, hora e clima, com obras disponíveis offline.  
+[Ver projeto](https://github.com/ludezam/Quadro-LDZ) · [Testar a demo](https://ludezam.github.io/Quadro-LDZ/demo.html)
 
-**Tempo LDZ** · Previsão e radar em um app web cujo visual acompanha o clima e a hora do dia.  
-[Ver código](https://github.com/ludezam/tempoLDZ) · [Abrir o app](https://ludezam.github.io/tempoLDZ/)
+### Tempo LDZ
+Previsão e radar em um app web que muda de visual conforme o clima e a hora do dia.  
+[Ver projeto](https://github.com/ludezam/tempoLDZ) · [Abrir o app](https://ludezam.github.io/tempoLDZ/)
 
-Também faço o [Controle LDZ](https://github.com/ludezam/Controle-LDZ), um controle remoto pelo navegador para TVs e projetores Android.
+### Controle LDZ
+Um controle remoto pelo navegador para TVs e projetores Android.  
+[Ver projeto](https://github.com/ludezam/Controle-LDZ)

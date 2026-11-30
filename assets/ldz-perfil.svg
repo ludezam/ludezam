@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 298" role="img" aria-labelledby="title desc">
+<title id="title">Lucas Detoni. Da TV à web.</title><desc id="desc">Capa azul-petróleo com detalhes em verde-menta e uma ilustração de TV e celular.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0e2035"/><stop offset="1" stop-color="#123c49"/></linearGradient>
+ <linearGradient id="screen" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#193656"/><stop offset="1" stop-color="#152a47"/></linearGradient>
+ <linearGradient id="land" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#83dcc6"/><stop offset="1" stop-color="#2d817f"/></linearGradient>
+ <linearGradient id="phone" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#5662a7"/><stop offset="1" stop-color="#d28b8d"/></linearGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#ace7db" stroke-opacity=".075"/></pattern>
+ <clipPath id="edges"><rect width="960" height="298" rx="24"/></clipPath>
+ <clipPath id="tv"><rect x="649" y="72" width="221" height="127" rx="9"/></clipPath>
+</defs>
+<g clip-path="url(#edges)">
+ <rect width="960" height="298" fill="url(#bg)"/>
+ <path d="M637 0H960V298H512Z" fill="url(#grid)"/>
+ <circle cx="804" cy="149" r="107" fill="none" stroke="#6dbcb2" stroke-opacity=".34"/>
+ <circle cx="804" cy="149" r="134" fill="none" stroke="#6dbcb2" stroke-opacity=".24"/>
+ <path d="M637 244H911" stroke="#7acaba" stroke-opacity=".45"/>
+ <circle cx="704" cy="34" r="4" fill="#a1e1d2"/><circle cx="903" cy="59" r="3" fill="#e8b6ac"/><circle cx="592" cy="216" r="3" fill="#6faaa8"/>
+ <path d="M608 100h16m-8-8v16m307 102h12m-6-6v12" stroke="#99d8cc" opacity=".65"/>
+ <g font-family="Segoe UI,DejaVu Sans,sans-serif">
+  <rect x="47" y="38" width="66" height="36" rx="10" fill="#a6e4d5"/>
+  <text x="80" y="62" fill="#122c3e" text-anchor="middle" font-size="20" font-weight="800" letter-spacing="1">LDZ</text>
+  <text x="130" y="62" fill="#b8dbdb" font-size="18" font-weight="600" letter-spacing=".3">@ludezam</text>
+  <text x="43" y="152" fill="#f4fafc" font-size="75" font-weight="750" letter-spacing="-3">Lucas Detoni</text>
+  <text x="48" y="205" fill="#a6e4d5" font-size="38" font-weight="600">Da TV à web.</text>
+  <path d="M49 250h68" stroke="#a6e4d5" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <rect x="637" y="60" width="245" height="151" rx="16" fill="#101f34" stroke="#a2d7d0" stroke-width="2"/>
+ <g clip-path="url(#tv)">
+  <rect x="649" y="72" width="221" height="127" fill="url(#screen)"/>
+  <rect x="662" y="84" width="54" height="5" rx="2.5" fill="#b8e4dc"/>
+  <rect x="662" y="94" width="29" height="3" rx="1.5" fill="#6694a4"/>
+  <rect x="662" y="111" width="152" height="60" rx="6" fill="#214b62"/>
+  <circle cx="781" cy="130" r="11" fill="#f2c3aa"/>
+  <path d="M662 160l34-27 18 14 24-20 39 31 14-11 23 18v6H662Z" fill="url(#land)"/>
+  <g fill="#52768f"><rect x="662" y="179" width="36" height="12" rx="3"/><rect x="704" y="179" width="36" height="12" rx="3"/><rect x="746" y="179" width="36" height="12" rx="3"/><rect x="788" y="179" width="36" height="12" rx="3"/></g>
+  <rect x="662" y="179" width="36" height="12" rx="3" fill="none" stroke="#a6e4d5"/>
+ </g>
+ <path d="M739 212l-7 15m53-15 7 15" stroke="#a4d7d0" stroke-width="3" stroke-linecap="round"/>
+ <rect x="831" y="105" width="76" height="144" rx="14" fill="#14243c" stroke="#e4b9b9" stroke-width="2"/>
+ <rect x="837" y="111" width="64" height="132" rx="9" fill="url(#phone)"/>
+ <rect x="858" y="116" width="22" height="5" rx="2.5" fill="#24334e"/>
+ <path d="M880 132a10 10 0 1 0 7 17 10 10 0 0 1-7-17" fill="#fff0cd"/>
+ <path d="M853 154a5 5 0 0 1 5-5 7 7 0 0 1 13 2 4 4 0 0 1 0 8h-14a5 5 0 0 1-4-5z" fill="#ebedf9"/>
+ <text x="869" y="184" fill="#fff" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="22" text-anchor="middle" font-weight="700">24°</text>
+ <rect x="843" y="195" width="52" height="34" rx="5" fill="#353754" fill-opacity=".66"/>
+ <path d="M849 219l8-4 8 2 8-8 8 3 8-7" fill="none" stroke="#f0d7bd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x=".5" y=".5" width="959" height="297" rx="23.5" fill="none" stroke="#7ca7aa" stroke-opacity=".55"/>
+</svg>
